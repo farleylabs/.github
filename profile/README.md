@@ -4,9 +4,13 @@
 
 <p><strong>FarleyLabs is a software company.</strong><br />We design, build and run products that people rely on every day.</p>
 
-<a href="https://github.com/farleylabs/.github/blob/main/CODE_OF_CONDUCT.md"><img src="assets/badges/code-of-conduct.svg" alt="Code of conduct" height="32" /></a>
-<a href="https://github.com/farleylabs/.github/blob/main/SECURITY.md"><img src="assets/badges/security-policy.svg" alt="Security policy" height="32" /></a>
-<a href="https://github.com/farleylabs/.github/blob/main/SUPPORT.md"><img src="assets/badges/getting-help.svg" alt="Getting help" height="32" /></a>
+<p>
+  <a href="https://github.com/farleylabs/.github/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/farleylabs/.github/blob/main/SECURITY.md">Security policy</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/farleylabs/.github/blob/main/SUPPORT.md">Getting help</a>
+</p>
 
 </div>
 
