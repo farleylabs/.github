@@ -12,4 +12,10 @@
 
 FarleyLabs is a small team, organized to grow. When we open roles or contributions, we will announce them here.
 
+## Our policies
+
+- [Code of conduct](https://github.com/farleylabs/.github/blob/main/CODE_OF_CONDUCT.md)
+- [Security policy](https://github.com/farleylabs/.github/blob/main/SECURITY.md)
+- [Getting help](https://github.com/farleylabs/.github/blob/main/SUPPORT.md)
+
 <p align="center"><sub>© FarleyLabs. All rights reserved.</sub></p>
